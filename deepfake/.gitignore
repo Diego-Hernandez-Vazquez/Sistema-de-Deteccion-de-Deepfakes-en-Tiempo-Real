@@ -1,0 +1,11 @@
+# Dependencias de Node / Frontend
+node_modules/
+dist/
+
+# Dependencias de Python / Backend
+venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno (Seguridad)
+.env

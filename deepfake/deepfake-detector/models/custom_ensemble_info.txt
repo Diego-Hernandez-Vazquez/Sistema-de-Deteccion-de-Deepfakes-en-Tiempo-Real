@@ -1,0 +1,3 @@
+Modelo entrenado: 2025-12-01 18:07:41.510091
+Directorio real: data/real_images
+Directorio fake: data/fake_images
